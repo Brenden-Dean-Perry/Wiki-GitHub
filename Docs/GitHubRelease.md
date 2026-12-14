@@ -2,7 +2,7 @@
 
 A GitHub Release packages a version of your repository for people to discover and download. A release is associated with a Git tag, which marks a specific commit in your repository's history.
 
-A release can also include the compiled binaries or other assets you want to distribute. This enables users to download ready-to-use applications or libraries. 
+<u>Important takeaway:</u> A release can also include the compiled binaries or other assets you want to distribute. This enables users to download ready-to-use applications or libraries. 
 
 ## Before creating a release
 
