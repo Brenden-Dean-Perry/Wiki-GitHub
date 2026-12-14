@@ -5,15 +5,15 @@
 2. Go to Settings.
 3. Go to Developer Settings.
 
-![GitHub Developer Settings](..\Assets\DeveloperSettings.png)
+![GitHub Developer Settings](../Assets/DeveloperSettings.png)
 
 4. Go to Tokens (classic) and click “create new token.”
 
-![GitHub Create New Token](..\Assets\Token-Selection.png)
+![GitHub Create New Token](../Assets/Token-Selection.png)
 
 5. Copy the token once it is generated. This establishes access to your account from a generate token.
 
-![GitHub Generate Token](..\Assets\PostTokenGeneration.png)
+![GitHub Generate Token](../Assets/PostTokenGeneration.png)
 
 ## Preparing Package Meta Data for package upload
 1. Create a nuget.config file in the Release directory:
@@ -40,7 +40,7 @@
 ## Publishing NuGet Package to GitHub
 1. Add the documentation file to your build (in your project settings) to ensure XML (method, property, and class) documentation is included in the final build.
 
-![Package Properties](..\Assets\PackageProperties.png)
+![Package Properties](../Assets/PackageProperties.png)
 
 2. Set generate NuGet package on build = true.
 3. Set URLs to GitHub repositories for the project.
@@ -59,7 +59,7 @@ https://nuget.pkg.github.com/YOUR-REPOSITORY-NAME/index.json
 ```
 To your NuGet package sources in Visual Studio or by editing your nuget.config file.
 
-![NuGet Package Manager Settings]("..\Assets\NugetPackages.png")
+![NuGet Package Manager Settings](../Assets/NugetPackages.png)
 
 2. Add the package to your project using the NuGet Package Manager in Visual Studio or by running the following command in the Package Manager Console:
 ``` powershell
